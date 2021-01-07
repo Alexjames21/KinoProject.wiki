@@ -17,7 +17,11 @@ This project is basically an overhaul of the reference project made by Mr. Marti
 Phase 1: Learn the basics
 In the first phase, our goal is to understand the basics of internet technology. This includes studying the theory taught by Mr. Montecchiari and Mr. Martin and also scrutinizing the reference project and understanding how input and output look like when implementing different solutions. We also needed to learn the different applications and functions that are crucial for web development such as bootstrap, Heroku, javascript, and so on. 
 
-Phase 2: The second phase consists of constant and small development steps that form the websites look more on how we expect them to look. The biggest difference in a website's look and feel can be created with bootstrap, which is a really nice tool for the overall look, design and responsiveness of a web app. 
+Phase 2: The second phase consists of constant and small development steps that form the websites look more on how we expect them to look. The biggest difference in a website's look and feel can be created with bootstrap, which is a really nice tool for the overall look, design, and responsiveness of a web app. 
+
+Phase 3: The third step is the polishing of our created infrastructure. We want to execute bugfixes and also enhance the overall look and feel of our web app. 
+
+Phase 4: The last phase of our project is the go-live. This is the most exciting part of our project and the part when we finally make our web app publicly available, so everybody can rate and discuss his or her favorite movies. We don't expect the go-live to be perfectly seamless but we hope that we fixed the most problems in phase 3 already so that we do not have to apply too many post-release patches afterwards. The goal for our go-live is to have an accessible and working web app where every functionality we wanted to implement is working properly 
 
 ## Team Overview: 
 
