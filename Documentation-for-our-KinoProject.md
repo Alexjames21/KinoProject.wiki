@@ -29,7 +29,7 @@ Phase 4: The last phase of our project is the go-live. This is the most exciting
 ## Reflection 
 
 After having handed in the project, we want to reflect on various parts of the project.
-The easiest part of the project was easily the HTML part. We already had the module Introduction to Bit and we learned there how to create HTML pages and also how css works. The HTML part is obviously only one part of our project. The biggest part was probably the logic behind the webapp. We had a lot of problems with that. We were depressed a lot of times when things did not work out the way we wanted. 
+The easiest part of the project was easily the HTML part. We already had the module Introduction to Bit and we learned there how to create HTML pages and also how CSS works. The HTML part is obviously only one part of our project. The biggest part was probably the logic behind the web app. We had a lot of problems with that. We were depressed a lot of times when things did not work out the way we wanted. In the end, Mr. Martin helped us to at least deploy the project on Heroku. The business logic did not work until the end, but you can see in the master branch what we tried there. We probably underestimated the workload and knowledge required to get everything to work until the due date. We still think that we learned a lot of new things and we also enjoyed the moments where something worked out as we wanted it. 
 
 ## Team Overview: 
 
