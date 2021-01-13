@@ -25,7 +25,8 @@ Store rating data
 
 create a customer account 
 
-**Non-Functional Requirements: **
+**Non-Functional Requirements:**
+
 Corporate design with a movie theme 
 
 low maintenance times
