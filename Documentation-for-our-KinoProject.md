@@ -26,6 +26,10 @@ Phase 4: The last phase of our project is the go-live. This is the most exciting
 ## Page Structure
 ![Website Structure](https://github.com/Alexjames21/KinoProject/blob/master/MovieReview-web/src/main/resources/static/assets/img/gloomap_6ef335ba.png)
 
+## Reflection 
+
+After having handed in the project, we want to reflect on various parts of the project.
+The easiest part of the project was easily the HTML part. We already had the module Introduction to Bit and we learned there how to create HTML pages and also how css works. The HTML part is obviously only one part of our project. The biggest part was probably the logic behind the webapp. We had a lot of problems with that. We were depressed a lot of times when things did not work out the way we wanted. 
 
 ## Team Overview: 
 
